@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <h2 class="logo">Sushma Mudaliyar</h2>
+
+        <ul>
+
+            <li><a href="#home">Home</a></li>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#skills">Skills</a></li>
+
+            <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+    </div>
+
+    <div class="hero-section" id="home">
+
+        <div class="left-section">
+
+            <h3>Hello, I'm</h3>
+
+            <h1>Sushma</h1>
+
+            <p>
+                Beginner Frontend Developer learning HTML,
+                CSS and JavaScript by building projects.
+            </p>
+
+            <button>View Projects</button>
+
+        </div>
+
+        <div class="right-section">
+
+            <div class="image-box">
+
+                <img src="profile.jpg" alt="profile">
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="about-section" id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I enjoy creating simple and responsive websites.
+            I am currently improving my frontend development
+            skills and learning new concepts daily.
+        </p>
+
+    </div>
+
+    <div class="skills-section" id="skills">
+
+        <h2>My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                HTML
+            </div>
+
+            <div class="skill-card">
+                CSS
+            </div>
+
+            <div class="skill-card">
+                JavaScript
+            </div>
+
+            <div class="skill-card">
+                GitHub
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="project-section" id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <h3>Calculator</h3>
+
+                <p>
+                    Simple calculator using HTML CSS and JavaScript.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>Landing Page</h3>
+
+                <p>
+                    Responsive landing page with clean design.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="contact-section" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <input type="text" id="name" placeholder="Enter Name">
+
+        <input type="email" id="email" placeholder="Enter Email">
+
+        <textarea id="message" placeholder="Enter Message"></textarea>
+
+        <button class="contact-btn" onclick="sendMessage()">
+            Send
+        </button>
+
+    </div>
+
+    <footer>
+
+        <p>© 2026 Sushma Portfolio</p>
+
+    </footer>
+
+    <script>
+
+        function sendMessage(){
+
+            let name = document.getElementById("name").value;
+
+            let email = document.getElementById("email").value;
+
+            let message = document.getElementById("message").value;
+
+            if(name === "" || email === "" || message === ""){
+
+                alert("Please fill all details");
+
+            }
+
+            else{
+
+                alert("Message Sent Successfully!");
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
